@@ -1,0 +1,16 @@
+﻿{
+    "version":  "v0.17.0-beta.0",
+    "channel":  "beta",
+    "branch":  "beta",
+    "commit_sha":  "88e56b48",
+    "published_utc":  "2026-12-24T16:30:41Z",
+    "features":  [
+                     "Revamped Progression: Summons now advance through streamlined, predetermined level-ups across 4 active summon slots.",
+                     "Relics \u0026 Gilded Vaultwardens: Tough new Vaultwardens spawn throughout each run and drop Relic Chests packed with passive upgrades, including rare Combined Relics to discover.",
+                     "Dark Ascension Orbs: Defeating Minibosses now drops Ascension Orbs that let you choose a summon to ascend.",
+                     "HUD \u0026 Pause Menu Overhaul: Added Summon and Relic icon bars with hover/tap tooltips, a full build summary in the Pause menu, and a cleaner battlefield HUD.",
+                     "Combat \u0026 Summon Improvements: Added punchier critical-hit feedback, Bombardier blast scaling with Ranged Pierce, and smarter summon defense and targeting.",
+                     "Pacing \u0026 Endgame Rework: Reworked the endgame and adjusted run pacing.",
+                     "Audio \u0026 Fixes: Updated Theme A to a seamless looping track and fixed several class-ability and targeting bugs."
+                 ]
+}
