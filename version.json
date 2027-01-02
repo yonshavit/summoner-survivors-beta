@@ -1,0 +1,10 @@
+﻿{
+    "version":  "v0.17.0-beta.4",
+    "channel":  "beta",
+    "branch":  "beta",
+    "commit_sha":  "1ea8b43c",
+    "published_utc":  "2027-01-02T17:48:22Z",
+    "features":  [
+                     "Late-Game Frame-Time Optimizations: Staggered Burn and Poison damage ticks and batched overlapping Fire Burn proliferation damage to eliminate frame hitches during dense late-game swarms."
+                 ]
+}
